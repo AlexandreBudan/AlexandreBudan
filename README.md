@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Software Engineer & FinTech Enthusiast</h3>
 
 <p align="center">
-  <a href="https://github.com/AlexandreBudanDev/Portfolio" target="_blank">
+  <a href="https://alexandrebudan.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=%23FF7139" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/alexandre-budan/" target="_blank">
