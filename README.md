@@ -67,9 +67,3 @@ I am a Full-Stack Software Engineering student based in the Lyon area, bridging 
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-## 📊 Most Used Languages
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlexandreBudan&layout=compact&theme=radical&hide_border=true" alt="Alexandre's Top Languages" />
-</p>
