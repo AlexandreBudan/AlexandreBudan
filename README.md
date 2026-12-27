@@ -29,7 +29,7 @@ I am a Full-Stack Software Engineering student based in the Lyon area, bridging 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [journal-trading](https://github.com/AlexandreBudanDev/journal-trading) | Trading journal: session plan, trades, review and R-based statistics, with an MCP server for AI-assisted reviews | Nuxt 4, Fastify 5, PostgreSQL, Drizzle |
+| [journal-trading](https://github.com/AlexandreBudanDev/journal-trading) | Trading journal: session plan, trades, review and R-multiple (risk/reward) statistics, with an MCP server for AI-assisted reviews | Nuxt 4, Fastify 5, PostgreSQL, Drizzle |
 | [PEA-management](https://github.com/AlexandreBudanDev/PEA-management) | Quantitative allocation engine for a French equity savings plan: core/satellite, walk-forward calibration, backtests | Python, pandas, Docker |
 | [nexus-desk](https://github.com/AlexandreBudanDev/nexus-desk) | Desktop dashboard with modular widgets for macOS and Windows | Tauri 2, Vue 3, TypeScript |
 | [bot-trading-news](https://github.com/AlexandreBudan/bot-trading-news) | Discord bot that filters market news and sends priority alerts | Node.js, TypeScript, Docker |
